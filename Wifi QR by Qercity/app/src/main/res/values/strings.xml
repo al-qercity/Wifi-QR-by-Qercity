@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">Wifi QR by Qercity</string>
+
+    <!-- Main Screen -->
+    <string name="main_subtitle">Share your Wi-Fi in one quick scan</string>
+    <string name="cd_open_settings">Open Settings</string>
+    <string name="label_ssid">Wi-Fi name (SSID)</string>
+    <string name="placeholder_ssid">Enter network name</string>
+    <string name="label_security">Security type</string>
+    <string name="security_wpa_wpa2">WPA/WPA2</string>
+    <string name="security_wpa3">WPA3</string>
+    <string name="security_wep">WEP</string>
+    <string name="security_none">None</string>
+    <string name="label_password">Password</string>
+    <string name="placeholder_password">Enter password</string>
+    <string name="cd_show_password">Show password</string>
+    <string name="cd_hide_password">Hide password</string>
+    <string name="label_hidden_network">Hidden network</string>
+    <string name="hint_hidden_network">Turn on if the network name is hidden</string>
+    <string name="action_create_qr">Create QR</string>
+    <string name="action_creating_qr">Creating…</string>
+    <string name="action_share">Share</string>
+    <string name="action_save_to_gallery">Save to gallery</string>
+    <string name="cd_qr_code">Wi-Fi QR code for %1$s</string>
+    <string name="hint_scan_to_connect">Point a camera to join</string>
+    <string name="privacy_note">Works offline. Passwords are never saved.</string>
+
+    <!-- Validation & Feedback -->
+    <string name="error_ssid_required">Please enter the Wi-Fi network name</string>
+    <string name="error_password_required">Please enter the Wi-Fi password</string>
+    <string name="error_qr_failed">Could not create the QR code. Please check your input.</string>
+    <string name="msg_saved_to_gallery">Saved to gallery</string>
+    <string name="error_save_failed">Could not save the QR code image</string>
+    <string name="error_share_failed">Could not share the QR code image</string>
+    <string name="error_permission_denied">Storage permission is needed to save on this Android version</string>
+    <string name="share_chooser_title">Share Wi-Fi QR code</string>
+    <string name="share_subject">Wi-Fi QR: %1$s</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="cd_navigate_back">Back</string>
+    <string name="action_donate">Donate</string>
+    <string name="cd_donate">Support on PayPal</string>
+    <string name="error_open_link">No browser app found to open this link</string>
+    <string name="label_theme_color">Theme color</string>
+    <string name="hint_theme_color">Tap to pick a new accent color</string>
+    <string name="cd_theme_color_preview">Current theme color %1$s</string>
+    <string name="action_reset_default">Reset to default</string>
+    <string name="hint_reset_default">Restore black, yellow, and white</string>
+    <string name="msg_theme_reset">Default colors restored</string>
+    <string name="msg_theme_applied">Theme color updated</string>
+    <string name="label_version">Version %1$s</string>
+    <string name="label_offline_badge">100% offline • No ads • No tracking</string>
+
+    <!-- Color Picker Dialog -->
+    <string name="dialog_color_title">Theme color</string>
+    <string name="dialog_color_preview_label">Preview</string>
+    <string name="dialog_color_preview_button">Sample button</string>
+    <string name="label_brightness">Brightness</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_apply">Apply</string>
+    <string name="cd_color_wheel">Color wheel selector</string>
+    <string name="cd_brightness_slider">Brightness slider</string>
+</resources>
